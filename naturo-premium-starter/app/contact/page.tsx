@@ -1,0 +1,3 @@
+"use client";
+
+export default function Contact(){return <main className="wrap section narrow"><span className="eyebrow">WE ARE HERE TO HELP</span><h1>যোগাযোগ করুন</h1><p className="lead">পণ্য বা অর্ডার সম্পর্কে কোনো প্রশ্ন থাকলে আমাদের লিখুন।</p><form className="checkout-form" onSubmit={e=>{e.preventDefault();alert('ডেমো ফর্ম — ইমেইল/API সংযোগ প্রয়োজন।')}}><label>আপনার নাম<input required placeholder="নাম"/></label><label>ইমেইল<input required type="email" placeholder="ইমেইল"/></label><label>আপনার বার্তা<textarea required placeholder="কীভাবে সাহায্য করতে পারি?"/></label><button className="btn">বার্তা পাঠান</button></form></main>}
